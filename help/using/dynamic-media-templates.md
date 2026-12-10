@@ -13,10 +13,10 @@ product_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: b4d4525733ecb7beeec9babd93b479a89760e820
+source-git-commit: b5ebc3c612508f55870311158a03048fb7390404
 workflow-type: tm+mt
-source-wordcount: '3017'
-ht-degree: 99%
+source-wordcount: '3023'
+ht-degree: 98%
 ---
 # Dynamic Media 範本{#dynamic-media-templates}
 
@@ -27,7 +27,7 @@ ht-degree: 99%
 >id="assets_dm_templates"
 >title="管理 Dynamic Media 範本"
 >abstract="透過容易使用的所見即所得介面即時建立影像和文字橫幅並進行個人化設定，再將 Dynamic Media URL 嵌入任何第一方或第三方應用程式中，打造極具吸引力的體驗。 馬上試用！"
->additional-url="https://images-tv.adobe.com/mpcv3/4477/b74738ca-888c-4a37-9a9e-14fabd68ee45_1738206841.854x480at800_h264.mp4" text="觀看影片"
+>additional-url="https://images-tv.adobe.com/mpcv3/4477/3510395/83ae6547-4e15-42b2-8ded-5e85c06d399f/f729d5d8-8155-4beb-9355-1dba9ebb20b2_1796893371.854x480at800_h264.mp4" text="觀看影片"
 
 使用所見即所得範本編輯器建立 Dynamic Media 範本並加入多個影像和文字圖層，以便快速建立橫幅和傳單，並在下游應用程式中使用。 您也可以針對範本中包含的影像和文字圖層新增參數，並使用 [Dynamic Media URL](https://experienceleague.adobe.com/zh-hant/docs/commerce-admin/content-design/wysiwyg/storage/catalog-urls-dynamic-media) 即時更新這些圖層的值。
 
@@ -80,7 +80,7 @@ Dynamic Media 範本的一些主要優勢包括：
 
    ![Dynamic Media 範本](/help/using/assets/DM-Assets1.png)
 
-1. 按一下「**[!UICONTROL 建立範本]**」，將範本儲存在 Dynamic Media Assets 之下，或導覽至資料夾並按一下「**[!UICONTROL 建立範本]**」，將範本儲存在該資料夾中。 接著出現&#x200B;**[!UICONTROL 新範本]**&#x200B;對話框。
+1. 按一下「**[!UICONTROL 建立範本]**」，將範本儲存在 Dynamic Media Assets 之下，或導覽至資料夾並按一下「**[!UICONTROL 建立範本]**」，將範本儲存在該資料夾中。 接著出現&#x200B;**[!UICONTROL 新範本]**對話框。
    ![如何建立可即時自訂的動態範本](/help/using/assets/new-template.png)
    若要在 **[!UICONTROL Dynamic Media Assets]** 之下[建立資料夾](/help/using/add-delete.md)，請於&#x200B;**[!UICONTROL 資產]**&#x200B;下建立資料夾。 **[!UICONTROL Assets]** 之下的資料夾樹狀結構會複製到 **[!UICONTROL Dynamic Media Assets]** 之下。
 1. 指定範本名稱、定義畫布寬度和高度，然後按一下「**[!UICONTROL 建立]**」。 接著顯示空白畫布，其兩側都提供建立範本時可使用的選單選項。 停留在選單選項上即可檢視其工具提示。
@@ -195,20 +195,20 @@ Dynamic Media 範本的一些主要優勢包括：
 
 **影像參數：**
 
-**X：**&#x200B;加入後，只要變更 URL 中的參數值，即可讓圖層沿其中心線水平移動，且平行於範本平面的 X 軸。
-**Y：**&#x200B;加入後，只要變更 URL 中的參數值，即可讓圖層沿其中心線垂直移動，且平行於範本平面的 Y 軸。
-**寬度：**&#x200B;加入後，只要變更 URL 中的參數值，即可調整圖層的寬度。
-**高度：**&#x200B;加入後，只要變更 URL 中的參數值，即可調整圖層的高度。
-**收合：**&#x200B;加入後，即可使用 0 (展開) 和 1 (收合) 來收合或展開範本中的圖層。
+**X：**加入後，只要變更 URL 中的參數值，即可讓圖層沿其中心線水平移動，且平行於範本平面的 X 軸。
+**Y：**加入後，只要變更 URL 中的參數值，即可讓圖層沿其中心線垂直移動，且平行於範本平面的 Y 軸。
+**寬度：**加入後，只要變更 URL 中的參數值，即可調整圖層的寬度。
+**高度：**加入後，只要變更 URL 中的參數值，即可調整圖層的高度。
+**收合：**加入後，即可使用 0 (展開) 和 1 (收合) 來收合或展開範本中的圖層。
 **來源：**&#x200B;加入後，只要透過 URL 中的參數值變更影像路徑，即可用新影像取代圖層的影像。
 
 **文字格式化參數：**
 
 加入以下參數，只要更新 URL 中的參數值，即可透過 URL 編輯文字、其字型、顏色和大小。
 
-**文字：**&#x200B;加入後即可透過 URL 更新文字。
-**字型系列：**&#x200B;加入後即可透過 URL 更新文字的字型。
-**字型大小：**&#x200B;加入後，即可透過 URL 更新文字的字型大小。
+**文字：**加入後即可透過 URL 更新文字。
+**字型系列：**加入後即可透過 URL 更新文字的字型。
+**字型大小：**加入後，即可透過 URL 更新文字的字型大小。
 **文字顏色：**&#x200B;加入後，即可透過 URL 更新文字的字型顏色。
 
 ### 將圖層分組，以便同時控制其可見度{#group-layers}
@@ -230,7 +230,7 @@ Dynamic Media 範本的一些主要優勢包括：
 
 執行以下步驟以預覽和發佈範本，並複製傳遞 URL：
 
-1. 在畫布頁面上，按一下「**[!UICONTROL 預覽]**」。 您也可以導覽至 **[!UICONTROL Assets Essentials]**&#x200B;**>** **[!UICONTROL Dynamic Media Assets]** **，**&#x200B;尋找並選取您的範本&#x200B;**，**&#x200B;再按一下「**[!UICONTROL 編輯範本]**」**>**「**[!UICONTROL 預覽]**」。 預覽頁面會顯示範本、其參數 (參數化的圖層和屬性)、發佈狀態以及&#x200B;**[!UICONTROL 發佈]**&#x200B;選項。
+1. 在畫布頁面上，按一下「**[!UICONTROL 預覽]**」。 您也可以導覽至 **[!UICONTROL Assets Essentials]****>** **[!UICONTROL Dynamic Media Assets]** **，**&#x200B;尋找並選取您的範本&#x200B;**，**&#x200B;再按一下「**[!UICONTROL 編輯範本]**」**>**「**[!UICONTROL 預覽]**」。 預覽頁面會顯示範本、其參數 (參數化的圖層和屬性)、發佈狀態以及&#x200B;**[!UICONTROL 發佈]**&#x200B;選項。
 1. 從&#x200B;**[!UICONTROL 範本參數]**&#x200B;面板中選取參數，編輯參數值並立即更新預覽中對應範本圖層的內容、大小、位置或文字格式。 例如：
    1. 選取文字圖層並編輯其文字，或
    1. 選取影像圖層，按一下![快速創作內容](/help/using/assets/add-image.svg)，從資產選擇器選取影像，然後按一下「**[!UICONTROL 重新整理]**」。
