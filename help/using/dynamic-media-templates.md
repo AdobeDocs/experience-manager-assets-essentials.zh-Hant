@@ -13,10 +13,10 @@ product_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: b4d4525733ecb7beeec9babd93b479a89760e820
+source-git-commit: b5ebc3c612508f55870311158a03048fb7390404
 workflow-type: tm+mt
-source-wordcount: '3017'
-ht-degree: 99%
+source-wordcount: '3023'
+ht-degree: 98%
 ---
 # Dynamic Media 範本{#dynamic-media-templates}
 
@@ -27,7 +27,7 @@ ht-degree: 99%
 >id="assets_dm_templates"
 >title="管理 Dynamic Media 範本"
 >abstract="透過容易使用的所見即所得介面即時建立影像和文字橫幅並進行個人化設定，再將 Dynamic Media URL 嵌入任何第一方或第三方應用程式中，打造極具吸引力的體驗。 馬上試用！"
->additional-url="https://images-tv.adobe.com/mpcv3/4477/b74738ca-888c-4a37-9a9e-14fabd68ee45_1738206841.854x480at800_h264.mp4" text="觀看影片"
+>additional-url="https://images-tv.adobe.com/mpcv3/4477/3510395/83ae6547-4e15-42b2-8ded-5e85c06d399f/f729d5d8-8155-4beb-9355-1dba9ebb20b2_1796893371.854x480at800_h264.mp4" text="觀看影片"
 
 使用所見即所得範本編輯器建立 Dynamic Media 範本並加入多個影像和文字圖層，以便快速建立橫幅和傳單，並在下游應用程式中使用。 您也可以針對範本中包含的影像和文字圖層新增參數，並使用 [Dynamic Media URL](https://experienceleague.adobe.com/zh-hant/docs/commerce-admin/content-design/wysiwyg/storage/catalog-urls-dynamic-media) 即時更新這些圖層的值。
 
