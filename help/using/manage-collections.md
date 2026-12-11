@@ -16,19 +16,17 @@ topic_v2:
     internal-label: Metadata
 source-git-commit: f026b389ce582ece5d2ca8745d291b1ae50d657e
 workflow-type: tm+mt
-source-wordcount: 915
+source-wordcount: '915'
 ht-degree: 100%
-
 ---
-
 # 管理集合 {#manage-collections}
 
 >[!CONTEXTUALHELP]
 >id="assets_collections"
 >title="管理集合"
->abstract="集合指 Assets Essentials 中一連串的資產、檔案夾或其他集合。 使用集合在使用者之間共用資產。 和檔案夾不同，集合可包含來自不同位置的資產。 您可以和使用者共用多個集合。 每個集合都包含資產的參考資料。 資產的參考完整性會跨越集合來維護。"
+>abstract="集合指 Assets Essentials 中的一組資產、檔案夾或其他集合。 使用集合在使用者之間共用資產。 和檔案夾不同，集合可包含來自不同位置的資產。 您可以和使用者共用多個集合。 每個集合都包含資產的參考資料。 資產的參考完整性會跨越集合來維護。"
 
-集合指 Adob&#x200B;&#x200B;e Experience Manager Assets Essentials 中一連串的資產、檔案夾或其他集合。 使用集合在使用者之間共用資產。
+集合指 Adobe Experience Manager Assets Essentials 中的一組資產、檔案夾或其他集合。 使用集合在使用者之間共用資產。
 
 和檔案夾不同，集合可包含來自不同位置的資產。
 
@@ -36,7 +34,7 @@ ht-degree: 100%
 You can share collections with various users that are assigned different levels of privileges, including viewing, editing, and so on.
 -->
 
-您可以和使用者共用多個集合。 每個集合都包含資產的參考資料。 資產的參考完整性會跨越集合來維護。
+您可以和使用者共用多個集合。 每個集合都包含資產的參考資料。 資產的參考完整性會在各集合之間維持不變。
 
 ![集合](assets/collections.png)
 
@@ -110,7 +108,7 @@ You can share collections with various users that are assigned different levels 
 
 ### 建立智慧型集合 {#create-smart-collection}
 
-若要建立 Smart Collection：
+若要建立智慧型集合：
 
 1. 按一下 **[!UICONTROL 篩選]** 和[定義搜索標準](search.md##refine-search-results)。
 
@@ -218,4 +216,4 @@ Click **[!UICONTROL Collections]** in the left rail and use the Search box to sp
 
 * 若要提供文件意見回饋，請使用右側邊欄提供的[!UICONTROL 編輯此頁面]![來編輯頁面](assets/do-not-localize/edit-page.png)或[!UICONTROL 記錄問題]![來建立 GitHub 問題](assets/do-not-localize/github-issue.png)
 
-* 聯絡[客戶服務](https://experienceleague.adobe.com/zh-hant?support-solution=General#support)
+* 聯絡[客戶服務](https://experienceleague.adobe.com/?support-solution=General#support)
